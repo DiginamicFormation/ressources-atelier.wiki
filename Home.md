@@ -6,11 +6,11 @@ L'atelier est constitué de 3 applications à développer. Voici la liste des ap
 * Gestion du transport
 
 Cet atelier, d'une durée de 9 jours est organisé comme suit:
-* une première journée, appelée [Sprint 0](https://github.com/roddet/atelier-java-angular/wiki/Sprint-0), au cours de laquelle les stagiaires: 
+* une première journée, appelée [Sprint 0](https://github.com/DiginamicFormation/ressources-atelier/wiki/Sprint-0), au cours de laquelle les stagiaires: 
   * découvrent les 3 applications, 
   * s'organisent en 3 équipes de 4 personnes
   * mettent en place, en équipe, les divers outils de la méthodologie SCRUM (Scrum board et burdown chart),
-* 2 [sprints](https://github.com/roddet/atelier-java-angular/wiki/Sprint-1-%C3%A0-N) d'une durée 4 jours
+* 2 [sprints](https://github.com/DiginamicFormation/ressources-atelier/wiki/Sprints) d'une durée 4 jours
 
 # Les applications
 
